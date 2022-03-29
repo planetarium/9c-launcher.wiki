@@ -5,7 +5,7 @@
 [![CircleCI][ci-badge]][ci]
 [![Discord][Discord-badge]][Discord]
 
-[Nine Chronicles Launcher][9c] is a launcher to easily manage game updates and resources.
+[Nine Chronicles Launcher][9c-launcher] is a launcher to easily manage game updates and resources.
 
 [ci-badge]: https://circleci.com/gh/planetarium/9c-launcher.svg?style=svg&circle-token=ca79d4f6281fe60cdde55d0f1c3d97d561106bda
 [ci]: https://circleci.com/gh/planetarium/nekoyume-unity
