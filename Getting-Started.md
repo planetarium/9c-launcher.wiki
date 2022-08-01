@@ -18,6 +18,7 @@ We hope you to easily start participating and/or contribute to NineChronicles fr
 
 ```bash
 git clone -c core.symlinks=true https://github.com/planetarium/9c-launcher --recursive
+cd 9c-launcher
 git checkout main # In case you're contributing, skip this
 git pull
 git submodule update --recursive
