@@ -15,6 +15,7 @@ We hope you to easily start participate and/or contribute to NineChronicles from
 ## 3. Prepare repository
 ```shell
 git clone -c core.symlinks=true https://github.com/planetarium/9c-launcher --recursive
+cd 9c-launcher
 git checkout main
 git pull
 git submodule update --recursive
