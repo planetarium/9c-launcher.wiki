@@ -1,0 +1,1 @@
+The Nine Chronicles Launcher is mainly responsible for managing your keystore, the game chain data, and launching the game and headless. It serves as a graphical interface to access the components of the Nine Chronicles with special features such as the Monster Collection, transfer and more.
