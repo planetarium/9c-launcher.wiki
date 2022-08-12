@@ -27,6 +27,7 @@ git checkout main  # In case you're contributing, skip this
 git pull
 git submodule update --recursive
 yarn install
+yarn lefthook install # installs git hook for contributing, feel free to skip
 ```
 
 ## 4. Build 9c-launcher
