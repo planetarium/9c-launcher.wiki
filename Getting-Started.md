@@ -14,6 +14,7 @@ This document guides you through building and running the Nine Chronicles launch
 - .NET
   - [.NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
   - [.NET Core 3.1](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
+- [Powershell 6 <](https://github.com/PowerShell/PowerShell/releases) for `yarn build-headless` on Windows
 - Optional
   - curl
 
