@@ -75,6 +75,8 @@ If you close the launcher on your taskbar, not terminal, this could happen when 
     - To prevent this, we recommend terminating the launcher with <kbd>Ctrl + C</kbd>.
 
 ## `src/v2/i18n` or `src/v2/stores` is missing
+Outdated as of https://github.com/planetarium/9c-launcher/pull/1817. We'll remove this section as the change makes into the upstream.
+
 Running or building the launcher may fail if you're running Windows. To enable the symbolic links, follow the guides in the link below.
 
 - Windows 10 version 1703 or newer: [the Microsoft documentation to enable the Developer Mode](https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development)
