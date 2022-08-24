@@ -24,7 +24,7 @@ The file inside here is meant to be run inside the [Electron main process](https
  - src/main/[mono]snapshot.ts - Responsible for downloading and updating the snapshots when the user is running its own node.
 
 ## src/v2
-This directory is where most of the UI code resides. The name is V2 due to some historical reasons, but we aim to change that (see #1713 for details).
+This directory is where most of the UI code resides. The name is V2 due to some historical reasons, but we aim to change that (see [#1713](https://github.com/planetarium/9c-launcher/issues/1713) for details).
 
  - src/v2/components - Some components designed to be reusable across the application.
  - src/v2/components/core - The components to draw the basic parts of the application.
