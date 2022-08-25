@@ -26,7 +26,7 @@ git clone -c core.symlinks=true https://github.com/planetarium/9c-launcher --rec
 cd 9c-launcher
 git checkout main  # In case you're contributing, skip this
 git pull
-git submodule update --recursive
+git submodule update --recursive --init
 yarn install
 yarn lefthook install # installs git hook for contributing, feel free to skip
 ```
